@@ -1,0 +1,17 @@
+[
+  {
+    "scheme_id": "IND-001",
+    "scheme_name": "Startup India Seed Fund",
+    "sector": ["technology", "agriculture"],
+    "eligibility": [
+      "Startup must be less than 2 years old",
+      "Must be DPIIT registered",
+      "Annual turnover must be less than 10000000"
+    ],
+    "required_documents": [
+      "Certificate of Incorporation",
+      "DPIIT Registration",
+      "Pitch Deck"
+    ]
+  }
+]
